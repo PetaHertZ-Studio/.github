@@ -10,7 +10,7 @@
 
  下面是Github功能的一些相关简介，助你速通Github：
  
-## GitHub 咋用？
+## GitHub 咋用？[GitHub Hello,World!](https://docs.github.com/zh/get-started/using-github/hello-world)
 
 简单来说，Git 帮你在自己电脑上记录每次提交改了什么，GitHub 让大家能围着同一个仓库一起写代码。
 
